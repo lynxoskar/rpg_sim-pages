@@ -1,0 +1,761 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-02-08T19:41:01.305668992+01:00",
+    "phase2_ready": true,
+    "issue_count": 128,
+    "compute_time_ms": 0
+  },
+  "quick_ref": {
+    "open_count": 54,
+    "actionable_count": 18,
+    "blocked_count": 36,
+    "in_progress_count": 0,
+    "top_picks": [
+      {
+        "id": "bd-1hv.12",
+        "title": "2.5 Wire Scores into app.py — trigger detection, prep → resolve → results flow",
+        "score": 0.6167662448221698,
+        "reasons": [
+          "🎯 Completing this unblocks 4 downstream issues (bd-1hv.13, bd-1hv.14, +2 more)",
+          "🔀 Critical path bottleneck (betweenness: 100%)",
+          "📊 High centrality in dependency graph (PageRank: 78%)",
+          "⚡ Low effort, high impact - good starting point",
+          "✅ Currently unclaimed - available for work",
+          "🚨 High priority (P1) - prioritize this work"
+        ],
+        "unblocks": 4
+      },
+      {
+        "id": "bd-o67.28.1",
+        "title": "Phase 0: WSL2/cross-platform audio probe — detect PulseAudio/PipeWire, test playback, graceful fallback to silent mode",
+        "score": 0.425148634981681,
+        "reasons": [
+          "🎯 Completing this unblocks 3 downstream issues (bd-o67.28.2, bd-o67.28.3, bd-o67.28.7)",
+          "📊 High centrality in dependency graph (PageRank: 93%)",
+          "⚡ Low effort, high impact - good starting point",
+          "✅ Currently unclaimed - available for work",
+          "🚨 High priority (P1) - prioritize this work"
+        ],
+        "unblocks": 3
+      },
+      {
+        "id": "bd-o67.25.1",
+        "title": "persistence/sqlite_store.py — open_database, schema creation, save/load with sqlite3.backup()",
+        "score": 0.33625748863833405,
+        "reasons": [
+          "🎯 Completing this unblocks 3 downstream issues (bd-o67.25.2, bd-o67.25.3, bd-o67.25.4)",
+          "📊 High centrality in dependency graph (PageRank: 52%)",
+          "✅ Currently unclaimed - available for work",
+          "🚨 High priority (P1) - prioritize this work"
+        ],
+        "unblocks": 3
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "bd-1hv.12",
+      "title": "2.5 Wire Scores into app.py — trigger detection, prep → resolve → results flow",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.6167662448221698,
+      "breakdown": {
+        "pagerank": 0.17259751984399077,
+        "betweenness": 0.2,
+        "blocker_ratio": 0.057777777777777775,
+        "staleness": 0.00006019735218541667,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.06825,
+        "urgency": 0.00026009991318363127,
+        "risk": 0.01048528137423857,
+        "pagerank_norm": 0.7845341811090489,
+        "betweenness_norm": 1,
+        "blocker_ratio_norm": 0.4444444444444444,
+        "staleness_norm": 0.0012039470437083333,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.6825,
+        "urgency_norm": 0.0026009991318363124,
+        "risk_norm": 0.1048528137423857,
+        "time_to_impact_explanation": "Deep in critical path (depth 6), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.282842712474619,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.1048528137423857,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Quick win - start here for fast progress",
+      "reasons": [
+        "🎯 Completing this unblocks 4 downstream issues (bd-1hv.13, bd-1hv.14, +2 more)",
+        "🔀 Critical path bottleneck (betweenness: 100%)",
+        "📊 High centrality in dependency graph (PageRank: 78%)",
+        "⚡ Low effort, high impact - good starting point",
+        "✅ Currently unclaimed - available for work",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1hv.13",
+        "bd-1hv.14",
+        "bd-1hv.15",
+        "bd-1hv.16"
+      ]
+    },
+    {
+      "id": "bd-o67.28.1",
+      "title": "Phase 0: WSL2/cross-platform audio probe — detect PulseAudio/PipeWire, test playback, graceful fallback to silent mode",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.425148634981681,
+      "breakdown": {
+        "pagerank": 0.2055253496129346,
+        "betweenness": 0,
+        "blocker_ratio": 0.043333333333333335,
+        "staleness": 0.00003482051124052855,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.06825,
+        "urgency": 0.00014900828564570203,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.9342061346042481,
+        "betweenness_norm": 0,
+        "blocker_ratio_norm": 0.3333333333333333,
+        "staleness_norm": 0.000696410224810571,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.6825,
+        "urgency_norm": 0.00149008285645702,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 6), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Quick win - start here for fast progress",
+      "reasons": [
+        "🎯 Completing this unblocks 3 downstream issues (bd-o67.28.2, bd-o67.28.3, bd-o67.28.7)",
+        "📊 High centrality in dependency graph (PageRank: 93%)",
+        "⚡ Low effort, high impact - good starting point",
+        "✅ Currently unclaimed - available for work",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-o67.28.2",
+        "bd-o67.28.3",
+        "bd-o67.28.7"
+      ]
+    },
+    {
+      "id": "bd-1hv.17",
+      "title": "3.3 Beat loop interaction — directive → resolve → narrate → repeat",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.37682648748200553,
+      "breakdown": {
+        "pagerank": 0.11197695813823667,
+        "betweenness": 0.15000000000000002,
+        "blocker_ratio": 0.028888888888888888,
+        "staleness": 0.00006016643677673612,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.05425,
+        "urgency": 0.0002593031787716471,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.5089861733556212,
+        "betweenness_norm": 0.75,
+        "blocker_ratio_norm": 0.2222222222222222,
+        "staleness_norm": 0.0012033287355347224,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.5425,
+        "urgency_norm": 0.002593031787716471,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 4), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1hv.15 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-1hv.18, bd-1hv.19",
+        "🔀 Critical path bottleneck (betweenness: 75%)",
+        "📊 High centrality in dependency graph (PageRank: 51%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by 2 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1hv.18",
+        "bd-1hv.19"
+      ],
+      "blocked_by": [
+        "bd-1hv.15",
+        "bd-1hv.16"
+      ]
+    },
+    {
+      "id": "bd-o67.25.1",
+      "title": "persistence/sqlite_store.py — open_database, schema creation, save/load with sqlite3.backup()",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.33625748863833405,
+      "breakdown": {
+        "pagerank": 0.11463402817078142,
+        "betweenness": 0,
+        "blocker_ratio": 0.043333333333333335,
+        "staleness": 0.00009439846847555941,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.05425,
+        "urgency": 0.0004029325430967457,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.5210637644126428,
+        "betweenness_norm": 0,
+        "blocker_ratio_norm": 0.3333333333333333,
+        "staleness_norm": 0.0018879693695111881,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.5425,
+        "urgency_norm": 0.0040293254309674564,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 4), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Start work on this issue",
+      "reasons": [
+        "🎯 Completing this unblocks 3 downstream issues (bd-o67.25.2, bd-o67.25.3, bd-o67.25.4)",
+        "📊 High centrality in dependency graph (PageRank: 52%)",
+        "✅ Currently unclaimed - available for work",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-o67.25.2",
+        "bd-o67.25.3",
+        "bd-o67.25.4"
+      ]
+    },
+    {
+      "id": "bd-o67.28.4",
+      "title": "Phase 1C: SFX playback — trigger one-shot sound effects from AudioBridge intents",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.3297426878679444,
+      "breakdown": {
+        "pagerank": 0.09676527635827173,
+        "betweenness": 0.030681818181818185,
+        "blocker_ratio": 0.057777777777777775,
+        "staleness": 0.000034166923961400463,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.05425,
+        "urgency": 0.00014787791543007802,
+        "risk": 0.005000000000000001,
+        "pagerank_norm": 0.4398421652648715,
+        "betweenness_norm": 0.1534090909090909,
+        "blocker_ratio_norm": 0.4444444444444444,
+        "staleness_norm": 0.0006833384792280093,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.5425,
+        "urgency_norm": 0.00147877915430078,
+        "risk_norm": 0.05,
+        "time_to_impact_explanation": "Deep in critical path (depth 4), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.1,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.05,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-o67.28.2 first to unblock this",
+      "reasons": [
+        "🎯 Completing this unblocks 3 downstream issues (bd-o67.28.10, bd-o67.28.11, bd-o67.28.9)",
+        "📊 High centrality in dependency graph (PageRank: 44%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by 2 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-o67.28.10",
+        "bd-o67.28.11",
+        "bd-o67.28.9"
+      ],
+      "blocked_by": [
+        "bd-o67.28.2",
+        "bd-o67.28.3"
+      ]
+    },
+    {
+      "id": "bd-1hv.19",
+      "title": "3.5 Wire major scores into interactive mode",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.304250853117892,
+      "breakdown": {
+        "pagerank": 0.08638057569986057,
+        "betweenness": 0.10909090909090909,
+        "blocker_ratio": 0.028888888888888888,
+        "staleness": 0.000060156307253375775,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.04725000000000001,
+        "urgency": 0.00025926018150522755,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.3926389804539117,
+        "betweenness_norm": 0.5454545454545454,
+        "blocker_ratio_norm": 0.2222222222222222,
+        "staleness_norm": 0.0012031261450675154,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.47250000000000003,
+        "urgency_norm": 0.0025926018150522756,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 3), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1hv.17 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-1hv.20, bd-1hv.21",
+        "🔀 Critical path bottleneck (betweenness: 55%)",
+        "📊 High centrality in dependency graph (PageRank: 39%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1hv.17 - complete that first",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1hv.20",
+        "bd-1hv.21"
+      ],
+      "blocked_by": [
+        "bd-1hv.17"
+      ]
+    },
+    {
+      "id": "bd-o67.28.3",
+      "title": "Phase 1B: AudioMixer — in-process background thread mixer using miniaudio, channel management (ambience/sfx/ui/voice)",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.26307831006660454,
+      "breakdown": {
+        "pagerank": 0.09821883787245726,
+        "betweenness": 0.011363636363636364,
+        "blocker_ratio": 0.043333333333333335,
+        "staleness": 0.00003417880589008488,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.061250000000000006,
+        "urgency": 0.00014790120793862772,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.4464492630566239,
+        "betweenness_norm": 0.056818181818181816,
+        "blocker_ratio_norm": 0.3333333333333333,
+        "staleness_norm": 0.0006835761178016975,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.6125,
+        "urgency_norm": 0.001479012079386277,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 5), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-o67.28.1 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 1 item(s): bd-o67.28.6",
+        "📊 High centrality in dependency graph (PageRank: 45%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-o67.28.1 - complete that first",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-o67.28.6"
+      ],
+      "blocked_by": [
+        "bd-o67.28.1"
+      ]
+    },
+    {
+      "id": "bd-1hv.15",
+      "title": "3.1 TacticalNarrator — await-based scene conversation with history",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.23442771792418754,
+      "breakdown": {
+        "pagerank": 0.06842976681279204,
+        "betweenness": 0.0715909090909091,
+        "blocker_ratio": 0.014444444444444444,
+        "staleness": 0.0000601819587738426,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.061250000000000006,
+        "urgency": 0.00025934509831500584,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.3110443946036002,
+        "betweenness_norm": 0.35795454545454547,
+        "blocker_ratio_norm": 0.1111111111111111,
+        "staleness_norm": 0.0012036391754768519,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.6125,
+        "urgency_norm": 0.0025934509831500585,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 5), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1hv.12 first to unblock this",
+      "reasons": [
+        "📊 High centrality in dependency graph (PageRank: 31%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1hv.12 - complete that first",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "blocked_by": [
+        "bd-1hv.12"
+      ]
+    },
+    {
+      "id": "bd-1hv.16",
+      "title": "3.2 Tactical dashboard screen TUI — clocks, momentum bar, directives",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": null,
+      "score": 0.23442769834748983,
+      "breakdown": {
+        "pagerank": 0.06842976681279204,
+        "betweenness": 0.0715909090909091,
+        "blocker_ratio": 0.014444444444444444,
+        "staleness": 0.000060176860677218366,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.061250000000000006,
+        "urgency": 0.0002593257255394832,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.3110443946036002,
+        "betweenness_norm": 0.35795454545454547,
+        "blocker_ratio_norm": 0.1111111111111111,
+        "staleness_norm": 0.0012035372135443673,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.6125,
+        "urgency_norm": 0.002593257255394832,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "Deep in critical path (depth 5), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1hv.12 first to unblock this",
+      "reasons": [
+        "📊 High centrality in dependency graph (PageRank: 31%)",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1hv.12 - complete that first",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "blocked_by": [
+        "bd-1hv.12"
+      ]
+    },
+    {
+      "id": "bd-1hv.21",
+      "title": "4.1 Remove CombatSystem — reroute all combat through Scores",
+      "type": "task",
+      "status": "open",
+      "priority": 2,
+      "labels": null,
+      "score": 0.22577107061539672,
+      "breakdown": {
+        "pagerank": 0.056267193153104744,
+        "betweenness": 0.0590909090909091,
+        "blocker_ratio": 0.028888888888888888,
+        "staleness": 0.00006014561611846065,
+        "priority_boost": 0.05,
+        "time_to_impact": 0.04025,
+        "urgency": 0.00025867841583125385,
+        "risk": 0.0020000000000000005,
+        "pagerank_norm": 0.2557599688777488,
+        "betweenness_norm": 0.29545454545454547,
+        "blocker_ratio_norm": 0.2222222222222222,
+        "staleness_norm": 0.001202912322369213,
+        "priority_boost_norm": 0.5,
+        "time_to_impact_norm": 0.40249999999999997,
+        "urgency_norm": 0.0025867841583125384,
+        "risk_norm": 0.020000000000000004,
+        "time_to_impact_explanation": "On dependency chain (depth 2), median estimate 60m",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.020000000000000004,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1hv.19 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-1hv.22, bd-1hv.25",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1hv.19 - complete that first"
+      ],
+      "unblocks_ids": [
+        "bd-1hv.22",
+        "bd-1hv.25"
+      ],
+      "blocked_by": [
+        "bd-1hv.19"
+      ]
+    }
+  ],
+  "quick_wins": [
+    {
+      "id": "bd-o67.25.1",
+      "title": "persistence/sqlite_store.py — open_database, schema creation, save/load with sqlite3.backup()",
+      "score": 1.1,
+      "reason": "Unblocks 3 items, high priority",
+      "unblocks_ids": [
+        "bd-o67.25.2",
+        "bd-o67.25.3",
+        "bd-o67.25.4"
+      ]
+    },
+    {
+      "id": "bd-o67.28.1",
+      "title": "Phase 0: WSL2/cross-platform audio probe — detect PulseAudio/PipeWire, test playback, graceful fallback to silent mode",
+      "score": 1.1,
+      "reason": "Unblocks 3 items, high priority",
+      "unblocks_ids": [
+        "bd-o67.28.2",
+        "bd-o67.28.3",
+        "bd-o67.28.7"
+      ]
+    },
+    {
+      "id": "bd-1hv.12",
+      "title": "2.5 Wire Scores into app.py — trigger detection, prep → resolve → results flow",
+      "score": 1.028771237954945,
+      "reason": "Unblocks 4 items, high priority",
+      "unblocks_ids": [
+        "bd-1hv.13",
+        "bd-1hv.14",
+        "bd-1hv.15",
+        "bd-1hv.16"
+      ]
+    },
+    {
+      "id": "bd-1hv.17",
+      "title": "3.3 Beat loop interaction — directive → resolve → narrate → repeat",
+      "score": 0.9339850002884625,
+      "reason": "Unblocks 2 items, high priority",
+      "unblocks_ids": [
+        "bd-1hv.18",
+        "bd-1hv.19"
+      ]
+    },
+    {
+      "id": "bd-1hv.19",
+      "title": "3.5 Wire major scores into interactive mode",
+      "score": 0.9339850002884625,
+      "reason": "Unblocks 2 items, high priority",
+      "unblocks_ids": [
+        "bd-1hv.20",
+        "bd-1hv.21"
+      ]
+    }
+  ],
+  "blockers_to_clear": [
+    {
+      "id": "bd-1hv.12",
+      "title": "2.5 Wire Scores into app.py — trigger detection, prep → resolve → results flow",
+      "unblocks_count": 4,
+      "unblocks_ids": [
+        "bd-1hv.13",
+        "bd-1hv.14",
+        "bd-1hv.15",
+        "bd-1hv.16"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-o67.25.1",
+      "title": "persistence/sqlite_store.py — open_database, schema creation, save/load with sqlite3.backup()",
+      "unblocks_count": 3,
+      "unblocks_ids": [
+        "bd-o67.25.2",
+        "bd-o67.25.3",
+        "bd-o67.25.4"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-o67.28.1",
+      "title": "Phase 0: WSL2/cross-platform audio probe — detect PulseAudio/PipeWire, test playback, graceful fallback to silent mode",
+      "unblocks_count": 3,
+      "unblocks_ids": [
+        "bd-o67.28.2",
+        "bd-o67.28.3",
+        "bd-o67.28.7"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-o67.28.4",
+      "title": "Phase 1C: SFX playback — trigger one-shot sound effects from AudioBridge intents",
+      "unblocks_count": 3,
+      "unblocks_ids": [
+        "bd-o67.28.10",
+        "bd-o67.28.11",
+        "bd-o67.28.9"
+      ],
+      "actionable": false,
+      "blocked_by": [
+        "bd-o67.28.2",
+        "bd-o67.28.3"
+      ]
+    },
+    {
+      "id": "bd-1hv.17",
+      "title": "3.3 Beat loop interaction — directive → resolve → narrate → repeat",
+      "unblocks_count": 2,
+      "unblocks_ids": [
+        "bd-1hv.18",
+        "bd-1hv.19"
+      ],
+      "actionable": false,
+      "blocked_by": [
+        "bd-1hv.15",
+        "bd-1hv.16"
+      ]
+    }
+  ],
+  "project_health": {
+    "counts": {
+      "total": 128,
+      "open": 54,
+      "closed": 74,
+      "blocked": 36,
+      "actionable": 18,
+      "by_status": {
+        "closed": 74,
+        "open": 54
+      },
+      "by_type": {
+        "epic": 10,
+        "task": 118
+      },
+      "by_priority": {
+        "1": 89,
+        "2": 34,
+        "3": 5
+      }
+    },
+    "graph": {
+      "node_count": 128,
+      "edge_count": 123,
+      "density": 0.007566437007874015,
+      "has_cycles": false,
+      "phase2_ready": true
+    },
+    "velocity": {
+      "closed_last_7_days": 74,
+      "closed_last_30_days": 74,
+      "avg_days_to_close": 0.024730787681312875,
+      "weekly": [
+        {
+          "week_start": "2026-02-02T00:00:00Z",
+          "closed": 74
+        },
+        {
+          "week_start": "2026-01-26T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-01-19T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-01-12T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-01-05T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2025-12-29T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2025-12-22T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2025-12-15T00:00:00Z",
+          "closed": 0
+        }
+      ]
+    }
+  },
+  "commands": {
+    "claim_top": "CI=1 bd update bd-1hv.12 --status in_progress --json",
+    "show_top": "CI=1 bd show bd-1hv.12 --json",
+    "list_ready": "CI=1 bd ready --json",
+    "list_blocked": "CI=1 bd blocked --json",
+    "refresh_triage": "bv --robot-triage"
+  }
+}

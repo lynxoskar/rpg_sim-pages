@@ -1,0 +1,68 @@
+{
+  "counts": {
+    "total": 128,
+    "open": 54,
+    "closed": 74,
+    "blocked": 36,
+    "actionable": 18,
+    "by_status": {
+      "closed": 74,
+      "open": 54
+    },
+    "by_type": {
+      "epic": 10,
+      "task": 118
+    },
+    "by_priority": {
+      "1": 89,
+      "2": 34,
+      "3": 5
+    }
+  },
+  "graph": {
+    "node_count": 128,
+    "edge_count": 123,
+    "density": 0.007566437007874015,
+    "has_cycles": false,
+    "phase2_ready": true
+  },
+  "velocity": {
+    "closed_last_7_days": 74,
+    "closed_last_30_days": 74,
+    "avg_days_to_close": 0.024730787681312875,
+    "weekly": [
+      {
+        "week_start": "2026-02-02T00:00:00Z",
+        "closed": 74
+      },
+      {
+        "week_start": "2026-01-26T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-01-19T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-01-12T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-01-05T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2025-12-29T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2025-12-22T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2025-12-15T00:00:00Z",
+        "closed": 0
+      }
+    ]
+  }
+}
